@@ -3,11 +3,16 @@ The following table list common GameMaker terms on the left and their Unity (rou
 
 Category | GameMaker | Unity
  :--- | :--- | :---
-Gameplay | Room | Scene
-|| Object | GameObject
-Editor | Resource Tree | Project Window
-|| Workspace | Scene View
-|| Properties Window | Inspector window
+Editor UI | Resource Tree | Project Window
+|| Room Properties Window | Scene View
+|| Object Properties Window | Inspector window
 || Compile Window | Console Window
+Resources | Sprite | Texture
+|| Sound | Audio Clip
+|| Background | Texture
+|| Script | C# Script
+|| Object | GameObject
+|| Room | Scene
+|| Extension | Plugin
 
 
